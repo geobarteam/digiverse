@@ -1,2 +1,10 @@
+node_modules/
+.playwright-mcp/
+.DS_Store
+Thumbs.db
+*.log
+
+# Browser profiles used by the VS Code debugger
+.vscode/.browser-profile/
 .claude/zyggy.lock
 .remember/

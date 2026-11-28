@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "site: check",
+      "detail": "Validate links, anchors and leftover markers",
+      "type": "shell",
+      "command": "node tools/check.mjs",
+      "problemMatcher": [],
+      "group": { "kind": "test", "isDefault": true }
+    },
+    {
+      "label": "swa: start",
+      "detail": "Serve site/ through the Static Web Apps emulator on http://localhost:4281",
+      "type": "shell",
+      "command": "npx swa start digiverse-site",
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "swa",
+        "pattern": { "regexp": "^x{0}$" },
+        "background": {
+          "activesBegins": true,
+          "beginsPattern": "Welcome to Azure Static Web Apps CLI",
+          "endsPattern": "Azure Static Web Apps emulator started"
+        }
+      }
+    },
+    {
+      "label": "swa: stop",
+      "type": "shell",
+      "command": "echo ${input:terminate}",
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    { "id": "terminate", "type": "command", "command": "workbench.action.tasks.terminate", "args": "swa: start" }
+  ]
+}

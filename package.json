@@ -1,0 +1,16 @@
+{
+  "name": "digiverse-site",
+  "private": true,
+  "type": "module",
+  "description": "Plain-HTML site for digiverse.be, deployed to Azure Static Web Apps",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "serve": "swa start digiverse-site"
+  },
+  "devDependencies": {
+    "@azure/static-web-apps-cli": "2.0.10"
+  }
+}
