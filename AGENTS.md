@@ -1,6 +1,6 @@
 # digiverse.be
 
-The public website of Digiverse: plain HTML in `site/`, deployed to Azure Static Web Apps (Free) by `.github/workflows/deploy.yml` on a push to `main` or a manual run. No generator, no framework, no database, no script on the page.
+The public website of Digiverse: plain HTML in `site/`, deployed to Azure Static Web Apps (Free) by the Azure-generated `.github/workflows/azure-static-web-apps-black-ground-099607110.yml` on a push to `main`. No generator, no framework, no database, no script on the page.
 
 ## Rules that never bend
 
